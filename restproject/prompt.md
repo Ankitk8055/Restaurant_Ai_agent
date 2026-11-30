@@ -2,7 +2,7 @@ I am building a restaurant order managament ai agent system using langgraph.
   
 I will explai you very clearly what i want and what is the architecture. i will also explain you the nodes the state and the edges.
 In the end i will give you test cases to simulate and to tell me whether they pass or not.
-
+ 
 The rough plan is:
 There will be a user. when the code runs the user will give an order. this will be takesn as an input which i will type
 This order should go to the llm. The order as of now should contain dish and the required quantity.
